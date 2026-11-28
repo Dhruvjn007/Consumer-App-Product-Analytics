@@ -1,0 +1,601 @@
+item_id,vendor_id,item_name,category,price_inr,is_veg
+1,1,Samosa,Snack,140,True
+2,1,Vada Pav,Snack,110,True
+3,1,Veg Sandwich,Snack,130,True
+4,1,Pav Bhaji,Snack,90,True
+5,1,Bhel Puri,Snack,65,True
+6,1,Paneer Puff,Snack,100,True
+7,1,Kachori,Snack,45,True
+8,1,Dhokla,Snack,130,True
+9,1,Poha,Snack,110,True
+10,1,Corn Chaat,Snack,125,True
+11,2,Quinoa Bowl,Meal,345,True
+12,2,Grilled Chicken Salad,Meal,330,False
+13,2,Paneer Tikka Bowl,Meal,310,True
+14,2,Millet Khichdi,Meal,215,True
+15,2,Sprouts Salad,Meal,260,True
+16,2,Burrito Bowl,Meal,185,True
+17,2,Greek Salad,Meal,205,True
+18,2,Tofu Stir Fry,Meal,295,True
+19,2,Oats Upma,Meal,305,True
+20,2,Fruit Bowl,Meal,345,True
+21,3,Veg Hakka Noodles,Meal,150,True
+22,3,Chilli Paneer,Meal,155,True
+23,3,Fried Rice,Meal,170,True
+24,3,Manchurian Gravy,Meal,130,True
+25,3,Schezwan Noodles,Meal,120,True
+26,3,Chilli Chicken,Meal,170,False
+27,3,Veg Momos,Meal,135,True
+28,3,Chicken Momos,Meal,200,False
+29,3,Spring Rolls,Meal,165,True
+30,3,Triple Rice,Meal,225,True
+31,4,Filter Coffee,Beverage,65,True
+32,4,Masala Chai,Beverage,105,True
+33,4,Cold Coffee,Beverage,105,True
+34,4,Fresh Lime Soda,Beverage,70,True
+35,4,Buttermilk,Beverage,65,True
+36,4,Mango Lassi,Beverage,95,True
+37,4,Green Tea,Beverage,50,True
+38,4,Hot Chocolate,Beverage,55,True
+39,4,Watermelon Juice,Beverage,40,True
+40,4,Iced Tea,Beverage,105,True
+41,5,Masala Dosa,Meal,140,True
+42,5,Idli Sambar,Meal,145,True
+43,5,Medu Vada,Meal,155,True
+44,5,Curd Rice,Meal,115,True
+45,5,Lemon Rice,Meal,130,True
+46,5,Rava Dosa,Meal,75,True
+47,5,Uttapam,Meal,75,True
+48,5,Pongal,Meal,140,True
+49,5,Bisi Bele Bath,Meal,115,True
+50,5,Mini Meals,Meal,130,True
+51,6,Filter Coffee,Beverage,40,True
+52,6,Masala Chai,Beverage,75,True
+53,6,Cold Coffee,Beverage,55,True
+54,6,Fresh Lime Soda,Beverage,75,True
+55,6,Buttermilk,Beverage,110,True
+56,6,Mango Lassi,Beverage,60,True
+57,6,Green Tea,Beverage,45,True
+58,6,Hot Chocolate,Beverage,65,True
+59,6,Watermelon Juice,Beverage,65,True
+60,6,Iced Tea,Beverage,95,True
+61,7,Samosa,Snack,125,True
+62,7,Vada Pav,Snack,115,True
+63,7,Veg Sandwich,Snack,85,True
+64,7,Pav Bhaji,Snack,130,True
+65,7,Bhel Puri,Snack,60,True
+66,7,Paneer Puff,Snack,40,True
+67,7,Kachori,Snack,50,True
+68,7,Dhokla,Snack,120,True
+69,7,Poha,Snack,90,True
+70,7,Corn Chaat,Snack,60,True
+71,8,Veg Hakka Noodles,Meal,175,True
+72,8,Chilli Paneer,Meal,125,True
+73,8,Fried Rice,Meal,205,True
+74,8,Manchurian Gravy,Meal,165,True
+75,8,Schezwan Noodles,Meal,155,True
+76,8,Chilli Chicken,Meal,145,False
+77,8,Veg Momos,Meal,195,True
+78,8,Chicken Momos,Meal,155,False
+79,8,Spring Rolls,Meal,115,True
+80,8,Triple Rice,Meal,120,True
+81,9,Paneer Butter Masala,Meal,285,True
+82,9,Dal Makhani,Meal,245,True
+83,9,Rajma Chawal,Meal,170,True
+84,9,Chole Kulche,Meal,295,True
+85,9,Veg Thali,Meal,260,True
+86,9,Chicken Curry Rice,Meal,250,False
+87,9,Aloo Paratha,Meal,200,True
+88,9,Butter Chicken Bowl,Meal,170,False
+89,9,Kadhi Chawal,Meal,135,True
+90,9,Egg Curry,Meal,280,False
+91,10,Quinoa Bowl,Meal,255,True
+92,10,Grilled Chicken Salad,Meal,215,False
+93,10,Paneer Tikka Bowl,Meal,230,True
+94,10,Millet Khichdi,Meal,280,True
+95,10,Sprouts Salad,Meal,210,True
+96,10,Burrito Bowl,Meal,325,True
+97,10,Greek Salad,Meal,310,True
+98,10,Tofu Stir Fry,Meal,300,True
+99,10,Oats Upma,Meal,255,True
+100,10,Fruit Bowl,Meal,285,True
+101,11,Samosa,Snack,95,True
+102,11,Vada Pav,Snack,75,True
+103,11,Veg Sandwich,Snack,55,True
+104,11,Pav Bhaji,Snack,50,True
+105,11,Bhel Puri,Snack,105,True
+106,11,Paneer Puff,Snack,60,True
+107,11,Kachori,Snack,140,True
+108,11,Dhokla,Snack,105,True
+109,11,Poha,Snack,80,True
+110,11,Corn Chaat,Snack,105,True
+111,12,Quinoa Bowl,Meal,345,True
+112,12,Grilled Chicken Salad,Meal,260,False
+113,12,Paneer Tikka Bowl,Meal,315,True
+114,12,Millet Khichdi,Meal,195,True
+115,12,Sprouts Salad,Meal,265,True
+116,12,Burrito Bowl,Meal,265,True
+117,12,Greek Salad,Meal,340,True
+118,12,Tofu Stir Fry,Meal,275,True
+119,12,Oats Upma,Meal,260,True
+120,12,Fruit Bowl,Meal,225,True
+121,13,Masala Dosa,Meal,100,True
+122,13,Idli Sambar,Meal,120,True
+123,13,Medu Vada,Meal,115,True
+124,13,Curd Rice,Meal,65,True
+125,13,Lemon Rice,Meal,160,True
+126,13,Rava Dosa,Meal,170,True
+127,13,Uttapam,Meal,75,True
+128,13,Pongal,Meal,125,True
+129,13,Bisi Bele Bath,Meal,75,True
+130,13,Mini Meals,Meal,140,True
+131,14,Filter Coffee,Beverage,95,True
+132,14,Masala Chai,Beverage,100,True
+133,14,Cold Coffee,Beverage,100,True
+134,14,Fresh Lime Soda,Beverage,50,True
+135,14,Buttermilk,Beverage,115,True
+136,14,Mango Lassi,Beverage,60,True
+137,14,Green Tea,Beverage,45,True
+138,14,Hot Chocolate,Beverage,85,True
+139,14,Watermelon Juice,Beverage,70,True
+140,14,Iced Tea,Beverage,105,True
+141,15,Paneer Butter Masala,Meal,265,True
+142,15,Dal Makhani,Meal,175,True
+143,15,Rajma Chawal,Meal,290,True
+144,15,Chole Kulche,Meal,170,True
+145,15,Veg Thali,Meal,215,True
+146,15,Chicken Curry Rice,Meal,165,False
+147,15,Aloo Paratha,Meal,290,True
+148,15,Butter Chicken Bowl,Meal,150,False
+149,15,Kadhi Chawal,Meal,130,True
+150,15,Egg Curry,Meal,200,False
+151,16,Veg Hakka Noodles,Meal,180,True
+152,16,Chilli Paneer,Meal,145,True
+153,16,Fried Rice,Meal,215,True
+154,16,Manchurian Gravy,Meal,200,True
+155,16,Schezwan Noodles,Meal,155,True
+156,16,Chilli Chicken,Meal,115,False
+157,16,Veg Momos,Meal,210,True
+158,16,Chicken Momos,Meal,140,False
+159,16,Spring Rolls,Meal,240,True
+160,16,Triple Rice,Meal,135,True
+161,17,Masala Dosa,Meal,160,True
+162,17,Idli Sambar,Meal,80,True
+163,17,Medu Vada,Meal,80,True
+164,17,Curd Rice,Meal,130,True
+165,17,Lemon Rice,Meal,165,True
+166,17,Rava Dosa,Meal,85,True
+167,17,Uttapam,Meal,95,True
+168,17,Pongal,Meal,155,True
+169,17,Bisi Bele Bath,Meal,175,True
+170,17,Mini Meals,Meal,120,True
+171,18,Paneer Butter Masala,Meal,145,True
+172,18,Dal Makhani,Meal,125,True
+173,18,Rajma Chawal,Meal,160,True
+174,18,Chole Kulche,Meal,145,True
+175,18,Veg Thali,Meal,240,True
+176,18,Chicken Curry Rice,Meal,140,False
+177,18,Aloo Paratha,Meal,210,True
+178,18,Butter Chicken Bowl,Meal,245,False
+179,18,Kadhi Chawal,Meal,225,True
+180,18,Egg Curry,Meal,155,False
+181,19,Samosa,Snack,120,True
+182,19,Vada Pav,Snack,120,True
+183,19,Veg Sandwich,Snack,55,True
+184,19,Pav Bhaji,Snack,55,True
+185,19,Bhel Puri,Snack,140,True
+186,19,Paneer Puff,Snack,85,True
+187,19,Kachori,Snack,75,True
+188,19,Dhokla,Snack,95,True
+189,19,Poha,Snack,115,True
+190,19,Corn Chaat,Snack,145,True
+191,20,Filter Coffee,Beverage,65,True
+192,20,Masala Chai,Beverage,115,True
+193,20,Cold Coffee,Beverage,40,True
+194,20,Fresh Lime Soda,Beverage,85,True
+195,20,Buttermilk,Beverage,90,True
+196,20,Mango Lassi,Beverage,50,True
+197,20,Green Tea,Beverage,50,True
+198,20,Hot Chocolate,Beverage,75,True
+199,20,Watermelon Juice,Beverage,115,True
+200,20,Iced Tea,Beverage,90,True
+201,21,Paneer Butter Masala,Meal,140,True
+202,21,Dal Makhani,Meal,270,True
+203,21,Rajma Chawal,Meal,265,True
+204,21,Chole Kulche,Meal,160,True
+205,21,Veg Thali,Meal,215,True
+206,21,Chicken Curry Rice,Meal,230,False
+207,21,Aloo Paratha,Meal,275,True
+208,21,Butter Chicken Bowl,Meal,230,False
+209,21,Kadhi Chawal,Meal,195,True
+210,21,Egg Curry,Meal,185,False
+211,22,Veg Hakka Noodles,Meal,200,True
+212,22,Chilli Paneer,Meal,230,True
+213,22,Fried Rice,Meal,170,True
+214,22,Manchurian Gravy,Meal,135,True
+215,22,Schezwan Noodles,Meal,135,True
+216,22,Chilli Chicken,Meal,210,False
+217,22,Veg Momos,Meal,220,True
+218,22,Chicken Momos,Meal,115,False
+219,22,Spring Rolls,Meal,110,True
+220,22,Triple Rice,Meal,190,True
+221,23,Filter Coffee,Beverage,50,True
+222,23,Masala Chai,Beverage,105,True
+223,23,Cold Coffee,Beverage,65,True
+224,23,Fresh Lime Soda,Beverage,50,True
+225,23,Buttermilk,Beverage,115,True
+226,23,Mango Lassi,Beverage,55,True
+227,23,Green Tea,Beverage,65,True
+228,23,Hot Chocolate,Beverage,50,True
+229,23,Watermelon Juice,Beverage,50,True
+230,23,Iced Tea,Beverage,40,True
+231,24,Samosa,Snack,60,True
+232,24,Vada Pav,Snack,45,True
+233,24,Veg Sandwich,Snack,105,True
+234,24,Pav Bhaji,Snack,115,True
+235,24,Bhel Puri,Snack,85,True
+236,24,Paneer Puff,Snack,75,True
+237,24,Kachori,Snack,95,True
+238,24,Dhokla,Snack,135,True
+239,24,Poha,Snack,135,True
+240,24,Corn Chaat,Snack,45,True
+241,25,Quinoa Bowl,Meal,210,True
+242,25,Grilled Chicken Salad,Meal,220,False
+243,25,Paneer Tikka Bowl,Meal,220,True
+244,25,Millet Khichdi,Meal,275,True
+245,25,Sprouts Salad,Meal,250,True
+246,25,Burrito Bowl,Meal,190,True
+247,25,Greek Salad,Meal,245,True
+248,25,Tofu Stir Fry,Meal,270,True
+249,25,Oats Upma,Meal,195,True
+250,25,Fruit Bowl,Meal,320,True
+251,26,Samosa,Snack,150,True
+252,26,Vada Pav,Snack,130,True
+253,26,Veg Sandwich,Snack,125,True
+254,26,Pav Bhaji,Snack,110,True
+255,26,Bhel Puri,Snack,125,True
+256,26,Paneer Puff,Snack,55,True
+257,26,Kachori,Snack,100,True
+258,26,Dhokla,Snack,95,True
+259,26,Poha,Snack,135,True
+260,26,Corn Chaat,Snack,90,True
+261,27,Veg Hakka Noodles,Meal,195,True
+262,27,Chilli Paneer,Meal,140,True
+263,27,Fried Rice,Meal,120,True
+264,27,Manchurian Gravy,Meal,170,True
+265,27,Schezwan Noodles,Meal,165,True
+266,27,Chilli Chicken,Meal,135,False
+267,27,Veg Momos,Meal,155,True
+268,27,Chicken Momos,Meal,155,False
+269,27,Spring Rolls,Meal,150,True
+270,27,Triple Rice,Meal,155,True
+271,28,Masala Dosa,Meal,140,True
+272,28,Idli Sambar,Meal,95,True
+273,28,Medu Vada,Meal,175,True
+274,28,Curd Rice,Meal,170,True
+275,28,Lemon Rice,Meal,120,True
+276,28,Rava Dosa,Meal,100,True
+277,28,Uttapam,Meal,125,True
+278,28,Pongal,Meal,160,True
+279,28,Bisi Bele Bath,Meal,140,True
+280,28,Mini Meals,Meal,155,True
+281,29,Filter Coffee,Beverage,90,True
+282,29,Masala Chai,Beverage,65,True
+283,29,Cold Coffee,Beverage,100,True
+284,29,Fresh Lime Soda,Beverage,55,True
+285,29,Buttermilk,Beverage,95,True
+286,29,Mango Lassi,Beverage,110,True
+287,29,Green Tea,Beverage,50,True
+288,29,Hot Chocolate,Beverage,90,True
+289,29,Watermelon Juice,Beverage,50,True
+290,29,Iced Tea,Beverage,100,True
+291,30,Paneer Butter Masala,Meal,135,True
+292,30,Dal Makhani,Meal,290,True
+293,30,Rajma Chawal,Meal,145,True
+294,30,Chole Kulche,Meal,295,True
+295,30,Veg Thali,Meal,265,True
+296,30,Chicken Curry Rice,Meal,225,False
+297,30,Aloo Paratha,Meal,260,True
+298,30,Butter Chicken Bowl,Meal,265,False
+299,30,Kadhi Chawal,Meal,290,True
+300,30,Egg Curry,Meal,165,False
+301,31,Veg Hakka Noodles,Meal,185,True
+302,31,Chilli Paneer,Meal,170,True
+303,31,Fried Rice,Meal,180,True
+304,31,Manchurian Gravy,Meal,215,True
+305,31,Schezwan Noodles,Meal,220,True
+306,31,Chilli Chicken,Meal,175,False
+307,31,Veg Momos,Meal,190,True
+308,31,Chicken Momos,Meal,240,False
+309,31,Spring Rolls,Meal,120,True
+310,31,Triple Rice,Meal,120,True
+311,32,Paneer Butter Masala,Meal,240,True
+312,32,Dal Makhani,Meal,195,True
+313,32,Rajma Chawal,Meal,260,True
+314,32,Chole Kulche,Meal,240,True
+315,32,Veg Thali,Meal,180,True
+316,32,Chicken Curry Rice,Meal,280,False
+317,32,Aloo Paratha,Meal,255,True
+318,32,Butter Chicken Bowl,Meal,170,False
+319,32,Kadhi Chawal,Meal,185,True
+320,32,Egg Curry,Meal,175,False
+321,33,Quinoa Bowl,Meal,205,True
+322,33,Grilled Chicken Salad,Meal,205,False
+323,33,Paneer Tikka Bowl,Meal,340,True
+324,33,Millet Khichdi,Meal,255,True
+325,33,Sprouts Salad,Meal,245,True
+326,33,Burrito Bowl,Meal,305,True
+327,33,Greek Salad,Meal,275,True
+328,33,Tofu Stir Fry,Meal,340,True
+329,33,Oats Upma,Meal,315,True
+330,33,Fruit Bowl,Meal,260,True
+331,34,Masala Dosa,Meal,180,True
+332,34,Idli Sambar,Meal,145,True
+333,34,Medu Vada,Meal,175,True
+334,34,Curd Rice,Meal,75,True
+335,34,Lemon Rice,Meal,160,True
+336,34,Rava Dosa,Meal,135,True
+337,34,Uttapam,Meal,75,True
+338,34,Pongal,Meal,130,True
+339,34,Bisi Bele Bath,Meal,140,True
+340,34,Mini Meals,Meal,60,True
+341,35,Filter Coffee,Beverage,75,True
+342,35,Masala Chai,Beverage,105,True
+343,35,Cold Coffee,Beverage,65,True
+344,35,Fresh Lime Soda,Beverage,75,True
+345,35,Buttermilk,Beverage,75,True
+346,35,Mango Lassi,Beverage,65,True
+347,35,Green Tea,Beverage,115,True
+348,35,Hot Chocolate,Beverage,105,True
+349,35,Watermelon Juice,Beverage,50,True
+350,35,Iced Tea,Beverage,120,True
+351,36,Quinoa Bowl,Meal,295,True
+352,36,Grilled Chicken Salad,Meal,290,False
+353,36,Paneer Tikka Bowl,Meal,195,True
+354,36,Millet Khichdi,Meal,330,True
+355,36,Sprouts Salad,Meal,185,True
+356,36,Burrito Bowl,Meal,220,True
+357,36,Greek Salad,Meal,205,True
+358,36,Tofu Stir Fry,Meal,310,True
+359,36,Oats Upma,Meal,215,True
+360,36,Fruit Bowl,Meal,335,True
+361,37,Veg Hakka Noodles,Meal,105,True
+362,37,Chilli Paneer,Meal,100,True
+363,37,Fried Rice,Meal,110,True
+364,37,Manchurian Gravy,Meal,190,True
+365,37,Schezwan Noodles,Meal,220,True
+366,37,Chilli Chicken,Meal,135,False
+367,37,Veg Momos,Meal,225,True
+368,37,Chicken Momos,Meal,110,False
+369,37,Spring Rolls,Meal,220,True
+370,37,Triple Rice,Meal,240,True
+371,38,Masala Dosa,Meal,155,True
+372,38,Idli Sambar,Meal,145,True
+373,38,Medu Vada,Meal,160,True
+374,38,Curd Rice,Meal,65,True
+375,38,Lemon Rice,Meal,85,True
+376,38,Rava Dosa,Meal,75,True
+377,38,Uttapam,Meal,120,True
+378,38,Pongal,Meal,150,True
+379,38,Bisi Bele Bath,Meal,135,True
+380,38,Mini Meals,Meal,160,True
+381,39,Paneer Butter Masala,Meal,250,True
+382,39,Dal Makhani,Meal,155,True
+383,39,Rajma Chawal,Meal,170,True
+384,39,Chole Kulche,Meal,250,True
+385,39,Veg Thali,Meal,295,True
+386,39,Chicken Curry Rice,Meal,230,False
+387,39,Aloo Paratha,Meal,130,True
+388,39,Butter Chicken Bowl,Meal,230,False
+389,39,Kadhi Chawal,Meal,130,True
+390,39,Egg Curry,Meal,280,False
+391,40,Filter Coffee,Beverage,95,True
+392,40,Masala Chai,Beverage,55,True
+393,40,Cold Coffee,Beverage,45,True
+394,40,Fresh Lime Soda,Beverage,55,True
+395,40,Buttermilk,Beverage,120,True
+396,40,Mango Lassi,Beverage,75,True
+397,40,Green Tea,Beverage,105,True
+398,40,Hot Chocolate,Beverage,90,True
+399,40,Watermelon Juice,Beverage,85,True
+400,40,Iced Tea,Beverage,50,True
+401,41,Veg Hakka Noodles,Meal,240,True
+402,41,Chilli Paneer,Meal,120,True
+403,41,Fried Rice,Meal,175,True
+404,41,Manchurian Gravy,Meal,160,True
+405,41,Schezwan Noodles,Meal,170,True
+406,41,Chilli Chicken,Meal,120,False
+407,41,Veg Momos,Meal,120,True
+408,41,Chicken Momos,Meal,140,False
+409,41,Spring Rolls,Meal,145,True
+410,41,Triple Rice,Meal,165,True
+411,42,Paneer Butter Masala,Meal,235,True
+412,42,Dal Makhani,Meal,195,True
+413,42,Rajma Chawal,Meal,195,True
+414,42,Chole Kulche,Meal,160,True
+415,42,Veg Thali,Meal,225,True
+416,42,Chicken Curry Rice,Meal,175,False
+417,42,Aloo Paratha,Meal,125,True
+418,42,Butter Chicken Bowl,Meal,195,False
+419,42,Kadhi Chawal,Meal,205,True
+420,42,Egg Curry,Meal,160,False
+421,43,Masala Dosa,Meal,130,True
+422,43,Idli Sambar,Meal,130,True
+423,43,Medu Vada,Meal,145,True
+424,43,Curd Rice,Meal,140,True
+425,43,Lemon Rice,Meal,140,True
+426,43,Rava Dosa,Meal,100,True
+427,43,Uttapam,Meal,155,True
+428,43,Pongal,Meal,125,True
+429,43,Bisi Bele Bath,Meal,110,True
+430,43,Mini Meals,Meal,135,True
+431,44,Samosa,Snack,95,True
+432,44,Vada Pav,Snack,120,True
+433,44,Veg Sandwich,Snack,140,True
+434,44,Pav Bhaji,Snack,140,True
+435,44,Bhel Puri,Snack,95,True
+436,44,Paneer Puff,Snack,95,True
+437,44,Kachori,Snack,130,True
+438,44,Dhokla,Snack,75,True
+439,44,Poha,Snack,130,True
+440,44,Corn Chaat,Snack,95,True
+441,45,Quinoa Bowl,Meal,200,True
+442,45,Grilled Chicken Salad,Meal,190,False
+443,45,Paneer Tikka Bowl,Meal,325,True
+444,45,Millet Khichdi,Meal,190,True
+445,45,Sprouts Salad,Meal,230,True
+446,45,Burrito Bowl,Meal,235,True
+447,45,Greek Salad,Meal,210,True
+448,45,Tofu Stir Fry,Meal,235,True
+449,45,Oats Upma,Meal,305,True
+450,45,Fruit Bowl,Meal,180,True
+451,46,Samosa,Snack,55,True
+452,46,Vada Pav,Snack,80,True
+453,46,Veg Sandwich,Snack,145,True
+454,46,Pav Bhaji,Snack,150,True
+455,46,Bhel Puri,Snack,125,True
+456,46,Paneer Puff,Snack,75,True
+457,46,Kachori,Snack,115,True
+458,46,Dhokla,Snack,120,True
+459,46,Poha,Snack,85,True
+460,46,Corn Chaat,Snack,110,True
+461,47,Filter Coffee,Beverage,55,True
+462,47,Masala Chai,Beverage,80,True
+463,47,Cold Coffee,Beverage,55,True
+464,47,Fresh Lime Soda,Beverage,55,True
+465,47,Buttermilk,Beverage,105,True
+466,47,Mango Lassi,Beverage,120,True
+467,47,Green Tea,Beverage,85,True
+468,47,Hot Chocolate,Beverage,105,True
+469,47,Watermelon Juice,Beverage,120,True
+470,47,Iced Tea,Beverage,50,True
+471,48,Paneer Butter Masala,Meal,200,True
+472,48,Dal Makhani,Meal,190,True
+473,48,Rajma Chawal,Meal,135,True
+474,48,Chole Kulche,Meal,255,True
+475,48,Veg Thali,Meal,200,True
+476,48,Chicken Curry Rice,Meal,205,False
+477,48,Aloo Paratha,Meal,145,True
+478,48,Butter Chicken Bowl,Meal,155,False
+479,48,Kadhi Chawal,Meal,285,True
+480,48,Egg Curry,Meal,130,False
+481,49,Quinoa Bowl,Meal,230,True
+482,49,Grilled Chicken Salad,Meal,265,False
+483,49,Paneer Tikka Bowl,Meal,280,True
+484,49,Millet Khichdi,Meal,265,True
+485,49,Sprouts Salad,Meal,195,True
+486,49,Burrito Bowl,Meal,220,True
+487,49,Greek Salad,Meal,325,True
+488,49,Tofu Stir Fry,Meal,290,True
+489,49,Oats Upma,Meal,290,True
+490,49,Fruit Bowl,Meal,295,True
+491,50,Veg Hakka Noodles,Meal,215,True
+492,50,Chilli Paneer,Meal,110,True
+493,50,Fried Rice,Meal,155,True
+494,50,Manchurian Gravy,Meal,180,True
+495,50,Schezwan Noodles,Meal,150,True
+496,50,Chilli Chicken,Meal,225,False
+497,50,Veg Momos,Meal,170,True
+498,50,Chicken Momos,Meal,215,False
+499,50,Spring Rolls,Meal,230,True
+500,50,Triple Rice,Meal,175,True
+501,51,Paneer Butter Masala,Meal,215,True
+502,51,Dal Makhani,Meal,140,True
+503,51,Rajma Chawal,Meal,190,True
+504,51,Chole Kulche,Meal,285,True
+505,51,Veg Thali,Meal,235,True
+506,51,Chicken Curry Rice,Meal,150,False
+507,51,Aloo Paratha,Meal,180,True
+508,51,Butter Chicken Bowl,Meal,155,False
+509,51,Kadhi Chawal,Meal,125,True
+510,51,Egg Curry,Meal,285,False
+511,52,Masala Dosa,Meal,95,True
+512,52,Idli Sambar,Meal,130,True
+513,52,Medu Vada,Meal,60,True
+514,52,Curd Rice,Meal,95,True
+515,52,Lemon Rice,Meal,145,True
+516,52,Rava Dosa,Meal,135,True
+517,52,Uttapam,Meal,180,True
+518,52,Pongal,Meal,135,True
+519,52,Bisi Bele Bath,Meal,115,True
+520,52,Mini Meals,Meal,150,True
+521,53,Filter Coffee,Beverage,110,True
+522,53,Masala Chai,Beverage,100,True
+523,53,Cold Coffee,Beverage,115,True
+524,53,Fresh Lime Soda,Beverage,105,True
+525,53,Buttermilk,Beverage,110,True
+526,53,Mango Lassi,Beverage,50,True
+527,53,Green Tea,Beverage,100,True
+528,53,Hot Chocolate,Beverage,75,True
+529,53,Watermelon Juice,Beverage,85,True
+530,53,Iced Tea,Beverage,90,True
+531,54,Veg Hakka Noodles,Meal,250,True
+532,54,Chilli Paneer,Meal,145,True
+533,54,Fried Rice,Meal,210,True
+534,54,Manchurian Gravy,Meal,210,True
+535,54,Schezwan Noodles,Meal,150,True
+536,54,Chilli Chicken,Meal,120,False
+537,54,Veg Momos,Meal,105,True
+538,54,Chicken Momos,Meal,215,False
+539,54,Spring Rolls,Meal,175,True
+540,54,Triple Rice,Meal,250,True
+541,55,Samosa,Snack,90,True
+542,55,Vada Pav,Snack,150,True
+543,55,Veg Sandwich,Snack,85,True
+544,55,Pav Bhaji,Snack,125,True
+545,55,Bhel Puri,Snack,50,True
+546,55,Paneer Puff,Snack,100,True
+547,55,Kachori,Snack,130,True
+548,55,Dhokla,Snack,140,True
+549,55,Poha,Snack,130,True
+550,55,Corn Chaat,Snack,45,True
+551,56,Veg Hakka Noodles,Meal,215,True
+552,56,Chilli Paneer,Meal,230,True
+553,56,Fried Rice,Meal,210,True
+554,56,Manchurian Gravy,Meal,220,True
+555,56,Schezwan Noodles,Meal,105,True
+556,56,Chilli Chicken,Meal,135,False
+557,56,Veg Momos,Meal,195,True
+558,56,Chicken Momos,Meal,230,False
+559,56,Spring Rolls,Meal,100,True
+560,56,Triple Rice,Meal,175,True
+561,57,Masala Dosa,Meal,65,True
+562,57,Idli Sambar,Meal,110,True
+563,57,Medu Vada,Meal,165,True
+564,57,Curd Rice,Meal,140,True
+565,57,Lemon Rice,Meal,90,True
+566,57,Rava Dosa,Meal,160,True
+567,57,Uttapam,Meal,100,True
+568,57,Pongal,Meal,160,True
+569,57,Bisi Bele Bath,Meal,95,True
+570,57,Mini Meals,Meal,130,True
+571,58,Quinoa Bowl,Meal,245,True
+572,58,Grilled Chicken Salad,Meal,225,False
+573,58,Paneer Tikka Bowl,Meal,330,True
+574,58,Millet Khichdi,Meal,210,True
+575,58,Sprouts Salad,Meal,195,True
+576,58,Burrito Bowl,Meal,240,True
+577,58,Greek Salad,Meal,300,True
+578,58,Tofu Stir Fry,Meal,315,True
+579,58,Oats Upma,Meal,350,True
+580,58,Fruit Bowl,Meal,230,True
+581,59,Filter Coffee,Beverage,50,True
+582,59,Masala Chai,Beverage,85,True
+583,59,Cold Coffee,Beverage,120,True
+584,59,Fresh Lime Soda,Beverage,95,True
+585,59,Buttermilk,Beverage,90,True
+586,59,Mango Lassi,Beverage,70,True
+587,59,Green Tea,Beverage,115,True
+588,59,Hot Chocolate,Beverage,80,True
+589,59,Watermelon Juice,Beverage,50,True
+590,59,Iced Tea,Beverage,70,True
+591,60,Paneer Butter Masala,Meal,130,True
+592,60,Dal Makhani,Meal,155,True
+593,60,Rajma Chawal,Meal,125,True
+594,60,Chole Kulche,Meal,200,True
+595,60,Veg Thali,Meal,235,True
+596,60,Chicken Curry Rice,Meal,180,False
+597,60,Aloo Paratha,Meal,195,True
+598,60,Butter Chicken Bowl,Meal,295,False
+599,60,Kadhi Chawal,Meal,255,True
+600,60,Egg Curry,Meal,215,False

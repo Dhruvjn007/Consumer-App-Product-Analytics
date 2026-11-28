@@ -1,0 +1,13 @@
+cafeteria_id,client_id,city,floor_capacity,num_vendors
+1,1,Bengaluru,250,5
+2,1,Bengaluru,500,5
+3,2,Bengaluru,500,5
+4,3,Hyderabad,400,5
+5,4,Pune,400,5
+6,4,Pune,600,5
+7,5,Jaipur,250,5
+8,6,Gurugram,500,5
+9,7,Gurugram,300,5
+10,8,Pune,250,5
+11,1,Bengaluru,400,5
+12,3,Hyderabad,600,5

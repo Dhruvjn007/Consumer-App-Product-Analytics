@@ -1,0 +1,9 @@
+client_id,client_name,industry,city,employee_count,onboarded_date
+1,Nimbus Softworks,IT Services,Bengaluru,4200,2026-01-05
+2,Orbitra Analytics,Analytics,Bengaluru,2100,2026-01-05
+3,Deccan FinServe,BFSI,Hyderabad,2600,2026-01-12
+4,Sahyadri Motors,Manufacturing,Pune,3100,2026-01-19
+5,Pinkcity Retail Tech,E-commerce,Jaipur,1500,2026-02-02
+6,Aravali Health,Healthcare,Gurugram,1800,2026-02-23
+7,Cobalt Consulting,Consulting,Gurugram,1400,2026-03-23
+8,Kaveri Cloudworks,IT Services,Pune,2000,2026-04-27
